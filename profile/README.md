@@ -17,18 +17,18 @@ You are made of molecules. You breathe them, eat them and shed them all day long
 <p align="center"><sub>Signing up is free, and it takes a name, an email address, a six-digit code and two choices.</sub></p>
 
 <p align="center">
-<a href="#how-to-join">How to join</a>&nbsp;·
-<a href="#the-nine-character-classes">The nine classes</a>&nbsp;·
-<a href="#a-two-minute-text-adventure">A text adventure</a>&nbsp;·
-<a href="#how-to-see-a-molecule">How to see a molecule</a>&nbsp;·
-<a href="#a-puzzle-with-three-strands-of-dna">A puzzle</a>&nbsp;·
-<a href="#six-questions-from-seventy-years-of-experiments">Six questions</a>&nbsp;·
-<a href="#six-molecules-to-name">Six molecules to name</a>&nbsp;·
-<a href="#things-to-play-watch-and-explore">Games and films</a>&nbsp;·
-<a href="#the-instrument-we-are-designing">The instrument</a>&nbsp;·
-<a href="#quests-in-our-public-code">Code quests</a>&nbsp;·
-<a href="#keltar-our-felt-advisor">Keltar</a>&nbsp;·
-<a href="#questions-people-ask">Questions people ask</a>
+<a href="#user-content-how-to-join">How to join</a>&nbsp;·
+<a href="#user-content-the-nine-character-classes">The nine classes</a>&nbsp;·
+<a href="#user-content-a-two-minute-text-adventure">A text adventure</a>&nbsp;·
+<a href="#user-content-how-to-see-a-molecule">How to see a molecule</a>&nbsp;·
+<a href="#user-content-a-puzzle-with-three-strands-of-dna">A puzzle</a>&nbsp;·
+<a href="#user-content-six-questions-from-seventy-years-of-experiments">Six questions</a>&nbsp;·
+<a href="#user-content-six-molecules-to-name">Six molecules to name</a>&nbsp;·
+<a href="#user-content-things-to-play-watch-and-explore">Games and films</a>&nbsp;·
+<a href="#user-content-the-instrument-we-are-designing">The instrument</a>&nbsp;·
+<a href="#user-content-quests-in-our-public-code">Code quests</a>&nbsp;·
+<a href="#user-content-keltar-our-felt-advisor">Keltar</a>&nbsp;·
+<a href="#user-content-questions-people-ask">Questions people ask</a>
 </p>
 
 ## How to join
