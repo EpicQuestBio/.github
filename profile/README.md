@@ -95,7 +95,7 @@ Nobody has answered the next question yet: can one small machine name any molecu
 <a href="https://www.epicquest.bio/3d-MR1"><img src="https://raw.githubusercontent.com/EpicQuestBio/.github/main/profile/images/mr1.webp" width="420" alt="A drawing of the MR1. A pink block with a big round screw cap sits on a blue block with a handle, and two clear tubes join them."></a>
 </p>
 
-The MR1 is a desktop instrument designed to count and size single molecules as they pass through a hole a few nanometres wide. (A nanometre is a millionth of a millimetre.) We are designing it in the open, and the design is in the public domain, so you can copy it, change it and build on it.
+The MR1 is a desktop instrument designed to count and size single molecules as they pass through a hole a few nanometres wide. (A nanometre is a millionth of a millimetre.) We are designing the MR1 in the open, and the design is in the public domain, so you can copy it, change it and build on it.
 
 * **Designed:** you can read the [parts, circuit boards and firmware](https://github.com/EpicQuestBio/MR1/blob/main/README.md) today. The parts are Python code, the boards are KiCad files, and the firmware runs on an ESP32-S3 chip.
 * **Simulated:** the repository holds our simulations of the instrument, and its tests check that the parts fit together.
