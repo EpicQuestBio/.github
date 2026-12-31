@@ -10,13 +10,9 @@ There are many Epic Quests all around us in the world. The one we're on is the b
 
 Our multi-year mission is to build compact, durable devices that can 'see' any kind of analyte in solution, from things you can see by naked eye all the way down to small molecules, without adding any special reagents to specifically look for anything. In other words, true solid-state, programmable molecular sensing without the complexity of using molecules to 'see' other molecules.
 
-That's insanely difficult--an Epic Quest. That's why we need you. That's why it's going to take a movement, and not just a company.
+Basically: something you just spit into, and 15 minutes later you're exploring millions of different translocation events in single analyte detectors, with the key thing making you feel whoozy made quite obvious very quickly.
 
-AI is probably already smart enough to help humans 'solve biology' if it only had the data. It's going to take a lot of data--longitudinal, population scale, deep and accurate--and years of it. We need to build this in any AI timeline.
-
-It must also use open source hardware and software, and the way it collects data must support personal biosovereignty--your complete ownership and control over any data you gather. If we don't build it that way, we get biofeudalism and the Feed. (ref. "The Diamond Age", but with superbiology as the form of nanotech we'll most want to build.)
-
-The actual technology that has to be built requires an Epic Quest. It's incredibly hard. 
+That's insanely difficult--an Epic Quest. That's why we need you. That's why it's going to take a movement, and not just a company. People have *barely* begun to think about what it would mean to have a box like that in your hand. 
 
 Everything we're doing here is with that in mind.
 
@@ -30,7 +26,7 @@ Everything we're doing here is with that in mind.
 <a href="https://www.epicquest.bio/3d-MR1"><img src="https://raw.githubusercontent.com/EpicQuestBio/.github/main/profile/images/mr1.webp" width="420" alt="A drawing of the MR1. A pink block with a big round screw cap sits on a blue block with a handle, and two clear tubes join them."></a>
 </p>
 
-The MR1 is a mug-sized Nanopore R&D device.
+The MR1 is a mug-sized Nanopore R&D device we'll be playing with together in 2027.
 
 See [parts, circuit boards and firmware](https://github.com/EpicQuestBio/MR1/blob/main/README.md) 
 
